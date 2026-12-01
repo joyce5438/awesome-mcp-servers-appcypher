@@ -473,6 +473,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🧑‍🎨 <a name="art-literature"></a>Art & Literature
 
+- [HelioVox](https://github.com/joyce5438/HelioVox) - Native macOS multi-track AI voice, music & podcast studio (14 MB Rust/Tauri app) with 43 live MCP tools for Gemini 3.8 Flash TTS, Google Lyria AI music, zero-key SFX/BGM libraries, timeline editing, and -16 LUFS + SRT export.
+
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
